@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fadmin\u002Flogin","\u002Fagroclimatic-services","\u002Fbulletins","\u002Fcropping-calendar-v2","\u002F","\u002Fsuperadmin\u002Flogin","\u002Ftown","\u002Fweather-services"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
